@@ -3,19 +3,11 @@
 
 A cloud-native three-tier blogging platform built with React, Node.js, and MySQL, containerized with Docker, and deployed on Amazon EKS using Jenkins CI/CD automation.
 
-<p align="center">
-  <a href="http://ae629cb36d01f48e2915b2f6a7cadde3-1776321446.ap-south-1.elb.amazonaws.com"><strong>🌐 VIEW LIVE APPLICATION</strong></a>
-</p>
+## 🌐 Live Application
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Cloud-AWS-orange?logo=amazonaws" />
-  <img src="https://img.shields.io/badge/Kubernetes-Amazon%20EKS-326CE5?logo=kubernetes" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?logo=jenkins" />
-  <img src="https://img.shields.io/badge/Container-Docker-2496ED?logo=docker" />
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?logo=react" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-339933?logo=nodedotjs" />
-  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql" />
-</p>
+**[🚀 Open Production Blog Application](http://ae629cb36d01f48e2915b2f6a7cadde3-1776321446.ap-south-1.elb.amazonaws.com)**
+
+**Technology Stack:** AWS | Amazon EKS | Jenkins | Docker | React | Node.js | MySQL
 
 ---
 
@@ -31,15 +23,7 @@ The application consists of three independent layers:
 
 The application is deployed on Amazon Elastic Kubernetes Service (EKS). Jenkins automates the CI/CD workflow, while SonarCloud, Trivy, Prometheus, Grafana, and Fluent Bit support code quality, security scanning, monitoring, and log collection.
 
-## 🌐 2. Live Application
-
-**Production Application:**
-
-http://ae629cb36d01f48e2915b2f6a7cadde3-1776321446.ap-south-1.elb.amazonaws.com
-
-The application is exposed through an AWS LoadBalancer and hosted on Amazon EKS.
-
-## 🏗️ 3. System Architecture
+## 🏗️ 2. System Architecture
 
 ```mermaid
 flowchart TD
@@ -65,7 +49,7 @@ flowchart TD
     M --> P[Fluent Bit]
 ```
 
-## 🛠️ 4. Technology Stack
+## 🛠️ 3. Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -84,7 +68,7 @@ flowchart TD
 | Persistent Storage | Amazon EBS |
 | Version Control | Git, GitHub |
 
-## ✨ 5. Application Features
+## ✨ 4. Application Features
 
 - User registration and authentication.
 - Login and protected application functionality.
@@ -95,7 +79,7 @@ flowchart TD
 - REST API-based backend.
 - MySQL-backed application data.
 
-## ⚙️ 6. CI/CD Pipeline
+## ⚙️ 5. CI/CD Pipeline
 
 Jenkins automates the application delivery workflow from source code to Kubernetes deployment.
 
@@ -124,7 +108,7 @@ Trivy is integrated into the CI/CD workflow to identify vulnerabilities in conta
 
 Security scan reports should be reviewed alongside the corresponding Jenkins build evidence.
 
-## ☁️ 7. AWS Infrastructure
+## ☁️ 6. AWS Infrastructure
 
 The project uses the following AWS services:
 
@@ -142,7 +126,7 @@ The project uses the following AWS services:
 
 **Kubernetes Namespace:** `blogapp`
 
-## ☸️ 8. Kubernetes Deployment
+## ☸️ 7. Kubernetes Deployment
 
 The application components run as Kubernetes workloads inside the `blogapp` namespace.
 
@@ -182,7 +166,7 @@ The deployment includes:
 
 These configurations support application health checks and controlled deployment updates.
 
-## 💾 9. Database and Persistent Storage
+## 💾 8. Database and Persistent Storage
 
 MySQL provides persistent storage for application data.
 
@@ -209,7 +193,7 @@ Database verification included:
 
 The database contained one user and four posts during the recorded verification.
 
-## 📊 10. Monitoring and Observability
+## 📊 9. Monitoring and Observability
 
 The monitoring stack uses Prometheus and Grafana.
 
@@ -231,7 +215,7 @@ Verified collection included frontend and backend logs.
 
 A persistent centralized log-storage backend and complete MySQL log collection remain areas for further improvement.
 
-## 🔐 11. Security and Configuration Management
+## 🔐 10. Security and Configuration Management
 
 The project incorporates several security-related practices:
 
@@ -253,7 +237,7 @@ Further security hardening includes reviewing:
 
 These controls should be independently verified before claiming a complete security audit.
 
-## 🔄 12. Deployment Rollback Strategy
+## 🔄 11. Deployment Rollback Strategy
 
 A rollback strategy is important for recovering from unsuccessful application releases.
 
@@ -270,7 +254,7 @@ The rollback workflow includes:
 
 Rollback and restoration testing were included in the project verification process.
 
-## 💻 13. Run Locally
+## 💻 12. Run Locally
 
 ### Prerequisites
 
@@ -307,7 +291,7 @@ docker compose up --build
 docker compose down
 ```
 
-## 📁 14. Repository Structure
+## 📁 13. Repository Structure
 
 ```text
 .
@@ -333,11 +317,10 @@ docker compose down
 │   └── init.sql
 │
 ├── docker-compose.yml
-├── .gitignore
 └── README.md
 ```
 
-## 🎯 15. Project Objectives and Learning Outcomes
+## 🎯 14. Project Objectives and Learning Outcomes
 
 This project demonstrates practical experience with:
 
@@ -355,8 +338,7 @@ This project demonstrates practical experience with:
 - Deployment verification and rollback practices.
 - AWS cloud infrastructure management.
 
-
-## 👨‍💻 17. Author
+## 👨‍💻 16. Author
 
 **GitHub:** [@gilllavish25](https://github.com/gilllavish25)
 
@@ -366,10 +348,6 @@ This project demonstrates practical experience with:
 
 ---
 
-<p align="center">
-
 ### ⭐ Thank You for Visiting This Project!
 
-**Built with React, Node.js, Docker, Jenkins, Kubernetes and AWS.**
-
-</p>
+*Built with React, Node.js, Docker, Jenkins, Kubernetes and AWS.*
