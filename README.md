@@ -338,7 +338,7 @@ This project demonstrates practical experience with:
 - Deployment verification and rollback practices.
 - AWS cloud infrastructure management.
 
-## 👨‍💻 16. Author
+## 👨‍💻 15. Author
 
 **GitHub:** [@gilllavish25](https://github.com/gilllavish25)
 
